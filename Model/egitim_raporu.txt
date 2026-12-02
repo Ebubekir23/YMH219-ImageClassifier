@@ -1,0 +1,25 @@
+﻿Eğitim tarihi      : 02.12.2026 08:41
+Veri seti          : TensorFlow flower_photos (3670 görüntü)
+Kategoriler        : daisy, dandelion, roses, sunflowers, tulips
+Eğitim / test      : 2000 / 500 görüntü (kategori başına 400 / 100)
+Yöntem             : ResNet18 özellik çıkarıcı (ONNX) + L-BFGS Maximum Entropy
+Donanım            : CPU (32 mantıksal çekirdek)
+Eğitim süresi      : 35,8 sn
+Doğruluk (micro)   : %89,0
+Doğruluk (macro)   : %89,0
+Log-loss           : 0,320
+
+Karışıklık matrisi (satır: gerçek, sütun: tahmin):
+
+Confusion table
+              ||========================================
+PREDICTED     ||     0 |     1 |     2 |     3 |     4 | Recall
+TRUTH         ||========================================
+0.      daisy ||    91 |     4 |     2 |     1 |     2 | 0,9100
+1.  dandelion ||     3 |    90 |     0 |     3 |     4 | 0,9000
+2.      roses ||     0 |     0 |    91 |     2 |     7 | 0,9100
+3. sunflowers ||     1 |     4 |     1 |    91 |     3 | 0,9100
+4.     tulips ||     5 |     0 |    12 |     1 |    82 | 0,8200
+              ||========================================
+Precision     ||0,9100 |0,9184 |0,8585 |0,9286 |0,8367 |
+
