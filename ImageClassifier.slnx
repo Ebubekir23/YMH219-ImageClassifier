@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ImageClassifier.Core/ImageClassifier.Core.csproj" />
+  <Project Path="ImageClassifier.Egitim/ImageClassifier.Egitim.csproj" />
+  <Project Path="ImageClassifier/ImageClassifier.csproj" />
+</Solution>
