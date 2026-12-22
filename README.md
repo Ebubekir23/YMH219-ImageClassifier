@@ -92,4 +92,4 @@ Klasör üzerinde toplu tahmin:
 
 ## Geliştirici
 
-Ebubekir Yılmaz – 250541051
+Ebubekir Yılmaz
